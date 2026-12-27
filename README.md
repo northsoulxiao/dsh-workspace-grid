@@ -14,6 +14,10 @@ The switch is one item in the workspace **view options** menu, next to **Group b
 - The switch state lives in browser `localStorage` (`dsh.workspaceGrid.enabled`) and survives restarts.
 - Colors are theme tokens: tiles and highlights follow light and dark mode.
 
+## Compatibility
+
+Verified on DeepSeek Harness `0.4.0-rc.1`. The package requires `^0.4.0-rc.1`.
+
 ## Install
 
 Install this folder as a bundle:
@@ -33,7 +37,6 @@ The bundle patch inserts the `workspace-grid` row, so the plugin appears in **Pl
 ## Known limits
 
 - The plugin matches the host's CSS-module class suffixes and a few `aria` attributes. If a DSH upgrade renames them, the rules stop applying and the list falls back to one column; nothing breaks.
-- Keyboard arrow navigation covers the stock menu items; the injected item is used with mouse or touch.
 - With **Group by → Single list** there is no workspace grouping, so the grid has nothing to lay out (the switch state is kept).
 
 ## License
